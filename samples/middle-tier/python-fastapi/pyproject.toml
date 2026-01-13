@@ -14,7 +14,7 @@ uvicorn = "^0.32.1"
 python-dotenv = "^1.0.1"
 loguru = "^0.7.3"
 azure-identity = "^1.19.0"
-azure-core = "^1.32.0"
+azure-core = "^1.38.0"
 websockets = "^14.1"
 rtclient = { url = "https://github.com/Azure-Samples/aoai-realtime-audio-sdk/releases/download/py%2Fv0.5.3/rtclient-0.5.3.tar.gz" }
 
